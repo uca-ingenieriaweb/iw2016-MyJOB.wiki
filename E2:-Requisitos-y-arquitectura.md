@@ -53,164 +53,164 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 * **Enviar notificaciones:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
 
 
-Casos de uso
+**Casos de uso**
 
-CU-01 Nombre: Registrar empresas
+**CU-01 Nombre:** Registrar empresas
 
-Descripción: El sistema permitirá los usuarios autorizados registrar nuevas empresas y editar los datos asociados a las mismas.
+**Descripción:** El sistema permitirá los usuarios autorizados registrar nuevas empresas y editar los datos asociados a las mismas.
 
-Actores:  El usuario de la aplicación.
+**Actores:**  El usuario de la aplicación.
 
-Flujo Básico: 
-Registrar nuevas empresas
-Editar los datos asociados a las mismas
+**Flujo Básico:**
+* Registrar nuevas empresas
+* Editar los datos asociados a las mismas
 
-Flujo Alternativo:
-Si el usuario no está autorizado se cancela el registro de la empresa
-
-
-CU-02 Nombre: Publicar ofertas de trabajo:
-
-Descripción: El sistema permitirá a los usuarios autorizados registrar nuevas ofertas de trabajo y editar sus datos. Asimismo, el sistema permitirá cambiar el estado de la oferta de trabajo, según avance su tramitación.
-
-Actores: El usuario de la aplicación. 
-
-Flujo Básico: 
-Registrar nuevas ofertas de trabajo
-Editar los datos de la oferta de trabajo
-Cambiar estado de la oferta de trabajo
-
-Flujo Alternativo: 
-Si el usuario no está autorizado se cancela el registro de la oferta de trabajo.
+**Flujo Alternativo:**
+* Si el usuario no está autorizado se cancela el registro de la empresa
 
 
-CU-03 Nombre: Registrar demandantes de empleo
+**CU-02 Nombre:** Publicar ofertas de trabajo:
 
-Actores: El usuario de la aplicación. 
+**Descripción:** El sistema permitirá a los usuarios autorizados registrar nuevas ofertas de trabajo y editar sus datos. Asimismo, el sistema permitirá cambiar el estado de la oferta de trabajo, según avance su tramitación.
 
-Descripción: El sistema permitirá a los usuarios registrarse como demandantes de empleo en la plataforma.
+**Actores:** El usuario de la aplicación. 
 
-Flujo Básico: 
-Registrarse como demandantes de empleo.
+**Flujo Básico:** 
+* Registrar nuevas ofertas de trabajo
+* Editar los datos de la oferta de trabajo
+* Cambiar estado de la oferta de trabajo
 
-Flujo Alternativo:
-
-
-CU-04 Nombre: Editar perfil de demandante
-
-Descripción: El sistema permitirá a los usuarios autorizados a editar su perfil de demandante para gestionar todos los datos que componen su perfil: puestos de trabajo que podrıa desempeñar, CV, etc. 
-
-Actores: El usuario de la aplicación. 
-
-Flujos Básico: 
-Editar perfil del demandante
-
-Flujos Alternativo: 
-Si el usuario no está autorizado se cancela el poder editar el perfil de demandante.
+**Flujo Alternativo: **
+* Si el usuario no está autorizado se cancela el registro de la oferta de trabajo.
 
 
-CU-05 Nombre: Buscar candidatos
+**CU-03 Nombre:** Registrar demandantes de empleo
 
-Descripción: El sistema permitirá los usuarios autorizados buscar posibles candidatos para las ofertas, según determinados criterios de búsqueda, que podrían ser los definidos en la propia oferta de trabajo u otros.
+**Actores:** El usuario de la aplicación. 
 
-Actores: El usuario de la aplicación.
+* Descripción: El sistema permitirá a los usuarios registrarse como demandantes de empleo en la plataforma.
 
-Flujos Básico:
-Buscar candidatos para las ofertas, según determinados criterios de búsqueda.
+* Flujo Básico: 
+* Registrarse como demandantes de empleo.
 
-Flujos Alternativo:
-Si el usuario no está autorizado se cancela la búsqueda de candidatos.
-
-
-CU-06 Nombre: Consultar perfil de demandantes
-
-Descripción: El sistema permitirá a los usuarios autorizados a consultar el perfil completo de los demandantes de empleo. 
-
-Actores: El usuario de la aplicación.
-Flujos Básico:
-Consultar el perfil completo de los demandantes de empleo
-
-Flujos Alternativo:
-Si el usuario no está autorizado se cancela la consulta del perfil de los demandantes de empleo.
+**Flujo Alternativo:**
 
 
-CU-07 Nombre: Buscar ofertas de trabajo
+**CU-04 Nombre:** Editar perfil de demandante
 
-Descripción: El sistema permitirá a los usuarios autorizados localizar ofertas de trabajo según determinados criterios de búsqueda, tales como empresa, titulación requerida, puesto de trabajo, localización, etc.
+**Descripción:** El sistema permitirá a los usuarios autorizados a editar su perfil de demandante para gestionar todos los datos que componen su perfil: puestos de trabajo que podrıa desempeñar, CV, etc. 
 
+**Actores:** El usuario de la aplicación. 
+
+**Flujos Básico: **
+* Editar perfil del demandante
+
+**Flujos Alternativo: **
+* Si el usuario no está autorizado se cancela el poder editar el perfil de demandante.
+
+
+**CU-05 Nombre:** Buscar candidatos
+
+**Descripción:** El sistema permitirá los usuarios autorizados buscar posibles candidatos para las ofertas, según determinados criterios de búsqueda, que podrían ser los definidos en la propia oferta de trabajo u otros.
+
+**Actores:** El usuario de la aplicación.
+
+**Flujos Básico:**
+* Buscar candidatos para las ofertas, según determinados criterios de búsqueda.
+
+**Flujos Alternativo:**
+* Si el usuario no está autorizado se cancela la búsqueda de candidatos.
+
+
+**CU-06 Nombre:** Consultar perfil de demandantes
+
+**Descripción:** El sistema permitirá a los usuarios autorizados a consultar el perfil completo de los demandantes de empleo. 
+
+**Actores:** El usuario de la aplicación.
+**Flujos Básico:**
+* Consultar el perfil completo de los demandantes de empleo
+
+**Flujos Alternativo:**
+* Si el usuario no está autorizado se cancela la consulta del perfil de los demandantes de empleo.
+
+
+**CU-07 Nombre:** Buscar ofertas de trabajo
+
+**Descripción:** El sistema permitirá a los usuarios autorizados localizar ofertas de trabajo según determinados criterios de búsqueda, tales como empresa, titulación requerida, puesto de trabajo, localización, etc.
+
+**Actores:** El usuario de la aplicación
+
+**Flujos Básico:**
+* Localizar ofertas de trabajo.
+
+**Flujos Alternativo:**
+* Si el usuario no está autorizado se cancela localización de ofertas de empleo.
+
+
+
+**CU-08 Nombre:** Consultar caracterısticas del trabajo ofertado 
+
+**Descripción:** El sistema permitirá a los usuarios autorizados visualizar las caracterısticas y condiciones particulares del puesto de trabajo ofertado, así como los datos de interés de la propia empresa.
+
+**Actores:** El usuario de la aplicación.
+
+**Flujos Básico:**
+* Visualizar las características de un puesto de trabajo ofertado
+* Visualizar datos de interés de la empresa con el puesto de trabajo ofertado.
+
+**Flujos Alternativo: **
+* Si el usuario no está autorizado se cancela la visualización de la oferta.
+
+
+
+
+**CU-09 Nombre:** Inscribir en ofertas
+
+**Descripción:** El sistema permitirá a los usuarios autorizados a inscribirse en ofertas de trabajo ya sea tras una búsqueda de ofertas en el sistema, o después de recibir una notificación automática y confirmar su aceptación.
+
+**Actores:** El usuario de la aplicación
+
+**Flujo Básico: **
+* El sistema permite inscribirse en ofertas de trabajo
+* Búsqueda de ofertas en el sistema
+* Notificación automática
+* Confirmar su aceptación 
+
+**Flujo Alternativo: **
+* Si el usuario no está autorizado se cancela la inscripción de la oferta.
+* No recibe o confirma aceptación.
+
+
+**CU-10 Nombre:** Tramitar inscripciones
+
+**Descripción:** El sistema permitirá a los usuarios autorizados descartar o aceptar la candidatura de los demandantes a las ofertas de empleo.
+
+**Actores:** El usuario de la aplicación
+
+**Flujo Básico:**
+* Descartar la candidatura de los demandantes a las ofertas de empleo.
+* Aceptar la candidatura de los demandantes a las ofertas de empleo.
+
+**Flujo Alternativo:**
+* Si el usuario no está autorizado no puede descartar o aceptar ninguna candidatura.
+
+
+**CU-11 Nombre:** Enviar notificaciones
+
+**Descripción:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
 Actores: El usuario de la aplicación
 
-Flujos Básico:
-Localizar ofertas de trabajo.
+**Flujo Básico: **
+* Realiza notificaciones según determinados eventos.
+* Realiza notificación de los cambios de estado de las ofertas.
 
-Flujos Alternativo:
-Si el usuario no está autorizado se cancela localización de ofertas de empleo.
-
-
-
-CU-08 Nombre: Consultar caracterısticas del trabajo ofertado 
-
-Descripción: El sistema permitirá a los usuarios autorizados visualizar las caracterısticas y condiciones particulares del puesto de trabajo ofertado, así como los datos de interés de la propia empresa.
-
-Actores: El usuario de la aplicación.
-
-Flujos Básico:
-Visualizar las características de un puesto de trabajo ofertado
-Visualizar datos de interés de la empresa con el puesto de trabajo ofertado.
-
-Flujos Alternativo: 
-Si el usuario no está autorizado se cancela la visualización de la oferta.
+**Flujo Alternativo:**
+* Si el usuario no está autorizado se cancelan las notificaciones.
 
 
-
-
-CU-09 Nombre: Inscribir en ofertas
-
-Descripción: El sistema permitirá a los usuarios autorizados a inscribirse en ofertas de trabajo ya sea tras una búsqueda de ofertas en el sistema, o después de recibir una notificación automática y confirmar su aceptación.
-
-Actores: El usuario de la aplicación
-
-Flujo Básico: 
-El sistema permite inscribirse en ofertas de trabajo
-Búsqueda de ofertas en el sistema
-Notificación automática
-Confirmar su aceptación 
-
-Flujo Alternativo: 
-Si el usuario no está autorizado se cancela la inscripción de la oferta.
-No recibe o confirma aceptación.
-
-
-CU-10 Nombre: Tramitar inscripciones
-
-Descripción: El sistema permitirá a los usuarios autorizados descartar o aceptar la candidatura de los demandantes a las ofertas de empleo.
-
-Actores: El usuario de la aplicación
-
-Flujo Básico:
-Descartar la candidatura de los demandantes a las ofertas de empleo.
-Aceptar la candidatura de los demandantes a las ofertas de empleo.
-
-Flujo Alternativo:
-Si el usuario no está autorizado no puede descartar o aceptar ninguna candidatura.
-
-
-CU-11 Nombre: Enviar notificaciones
-
-Descripción: El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
-Actores: El usuario de la aplicación
-
-Flujo Básico: 
-Realiza notificaciones según determinados eventos.
-Realiza notificación de los cambios de estado de las ofertas.
-
-Flujo Alternativo:
-Si el usuario no está autorizado se cancelan las notificaciones.
-
-
-4. Requisitos no funcionales
+**4. Requisitos no funcionales**
 				
-Seguridad 
+**Seguridad **
 	
 1. Los datos de la aplicación solo podrán ser accedidos y modificados por aquellas personas autorizadas para ello. Los perfiles de usuario de la aplicación serán los siguientes: usuario invitado, usuario demandante, gestor empresa, gestor ETT y administrador.
 
@@ -224,15 +224,15 @@ Seguridad
 
 6. El perfil de administrador tendrá acceso a todas las operaciones de mantenimiento (altas, bajas, modificaciones y consultas) de todas las entidades y relaciones del modelo de la aplicacion, ası como cambiar todos los parámetros que sean configurables.
 
-Interoperabilidad 
+**Interoperabilidad **
 
 1. La aplicación deberá seguir una Arquitectura Orientada a Servicios, de forma que todas las funcionalidades de la aplicación deberán estar accesibles, además de a través de la interfaz de usuario, mediante llamadas a servicios web que cumplan con la arquitectura ReST.
 
-2. Se valorará la utilización de los servicios web desde la propia aplicación o bien, desde aplicaciones externas. En el primer caso, serıa necesario incluir elementos de interacción asıncrona (AJAX) en la propia interfaz del cliente de modo que, por ejemplo, al rellenar la provincia o ciudad del demandante de empleo, automa ́ticamente se filtren los valores aplicables conforme el usuario los teclea en el campo oportuno. En el segundo caso, se podrıan recuperar datos de la plataforma para que aparezcan en otras aplicaciones web o móviles de interfaz reducida.
+2. Se valorará la utilización de los servicios web desde la propia aplicación o bien, desde aplicaciones externas. En el primer caso, serıa necesario incluir elementos de interacción asıncrona (AJAX) en la propia interfaz del cliente de modo que, por ejemplo, al rellenar la provincia o ciudad del demandante de empleo, automáticamente se filtren los valores aplicables conforme el usuario los teclea en el campo oportuno. En el segundo caso, se podrıan recuperar datos de la plataforma para que aparezcan en otras aplicaciones web o móviles de interfaz reducida.
 
 3. También será valorable el hacer uso de datos procedentes de sistemas externos a la hora de poblar la base de datos del sistema.			
 					
-Fiabilidad 
+**Fiabilidad **
 				
 1. Se realiza un correcto tratamiento de los errores originados por el usuario.
 
@@ -240,7 +240,7 @@ Fiabilidad
 
 3. Las peticiones concurrentes de acceso a la base de datos deben dejar a la aplicación siempre en un estado consistente.
 				
-Portabilidad 
+**Portabilidad **
 	
 1. Es recomendable que el sitio web sea multi-idioma, presentando los textos de la interfaz de usuario en castellano y en inglés. Asimismo, el tratamiento de fechas y números se hace de forma adecuada.
 
@@ -250,13 +250,13 @@ Portabilidad
 
 4. La aplicación deberá cumplir con los estándares marcados por el WWW Consortium (HTML 4.0 o superior, CSS 2.0, etc.), para maximizar su correcto uso en distintos navegadores.
 				
-Eficiencia 
+**Eficiencia **
 
 1. Las consultas a la base de datos deberán estar optimizadas para evitar, por ejemplo, el problema de las N+1 consultas que surge con el uso de los motores ORM sin configurar. La base de datos deberá disponer de un pool de conexiones configurables.
 
 2. Se utilizan soluciones estándar o ad-hoc para cacheo de datos que permitan mejorar el rendimiento del sistema.
 			
-Operabilidad 
+**Operabilidad **
 
 
 1. El sitio web deberá tener una estructura clara, ordenando el contenido y las funciones de la aplicación en pestañas o apartados que abarquen todas las funcionalidades disponibles, según el perfil de seguridad del usuario conectado.
@@ -267,7 +267,7 @@ Operabilidad
 
 4. El sitio web deberá cumplir con las normas de accesibilidad para aplicaciones web (WAI 2.0) definidas por el WWW Consortium, debiendo cumplir como mınimo el nivel A.
 				
-Mantenibilidad 
+**Mantenibilidad **
 				
 1. En la implementación de las clases del modelo se respetan los principios clásicos de diseño (alta cohesión, bajo acoplamiento, etc.), y se aplican patrones de diseño habituales, como el Active Record o el Data Access Object.
 
