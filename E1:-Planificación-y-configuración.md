@@ -25,6 +25,7 @@ Cada miembro del grupo tomará diferentes roles, consiguiendo así, que se indep
 **Roles:**  Administración de base de datos, Administración de Sistemas, Analista/Programador, Arquitecto software
 
 **3.- Planificación del proyecto**
+
 El grupo se reunirá cada jueves para revisar y controlar lo que se tiene hecho hasta el momento, asignando nuevas tareas para realizar a lo largo de la semana y en caso de que sea necesario, también se asignará otro día adicional para terminar o modificar algunas partes concretas del proyectos en el que hayamos encontrado dificultades. En el caso de entrega de cada Hito, el grupo se reunirá tres días antes del plazo fijado, para comprobar que cumplimos los objetivos de la entrega o en su defecto, terminar o perfeccionar lo que falte.
 
 * **Entregable:** 1 
