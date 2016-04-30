@@ -80,7 +80,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 * Editar los datos de la oferta de trabajo
 * Cambiar estado de la oferta de trabajo
 
-**Flujo Alternativo: **
+**Flujo Alternativo:**
 * Si el usuario no está autorizado se cancela el registro de la oferta de trabajo.
 
 
@@ -90,7 +90,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 
 * Descripción: El sistema permitirá a los usuarios registrarse como demandantes de empleo en la plataforma.
 
-* Flujo Básico: 
+**Flujo Básico:**
 * Registrarse como demandantes de empleo.
 
 **Flujo Alternativo:**
@@ -102,10 +102,10 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 
 **Actores:** El usuario de la aplicación. 
 
-**Flujos Básico: **
+**Flujos Básico:**
 * Editar perfil del demandante
 
-**Flujos Alternativo: **
+**Flujos Alternativo:**
 * Si el usuario no está autorizado se cancela el poder editar el perfil de demandante.
 
 
@@ -158,7 +158,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 * Visualizar las características de un puesto de trabajo ofertado
 * Visualizar datos de interés de la empresa con el puesto de trabajo ofertado.
 
-**Flujos Alternativo: **
+**Flujos Alternativo:**
 * Si el usuario no está autorizado se cancela la visualización de la oferta.
 
 
@@ -170,13 +170,13 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 
 **Actores:** El usuario de la aplicación
 
-**Flujo Básico: **
+**Flujo Básico:**
 * El sistema permite inscribirse en ofertas de trabajo
 * Búsqueda de ofertas en el sistema
 * Notificación automática
 * Confirmar su aceptación 
 
-**Flujo Alternativo: **
+**Flujo Alternativo:**
 * Si el usuario no está autorizado se cancela la inscripción de la oferta.
 * No recibe o confirma aceptación.
 
