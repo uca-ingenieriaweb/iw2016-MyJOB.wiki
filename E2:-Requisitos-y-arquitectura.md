@@ -200,7 +200,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 **Descripción:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
 Actores: El usuario de la aplicación
 
-**Flujo Básico: **
+**Flujo Básico:**
 * Realiza notificaciones según determinados eventos.
 * Realiza notificación de los cambios de estado de las ofertas.
 
@@ -210,7 +210,7 @@ Actores: El usuario de la aplicación
 
 **4. Requisitos no funcionales**
 				
-**Seguridad **
+**Seguridad**
 	
 1. Los datos de la aplicación solo podrán ser accedidos y modificados por aquellas personas autorizadas para ello. Los perfiles de usuario de la aplicación serán los siguientes: usuario invitado, usuario demandante, gestor empresa, gestor ETT y administrador.
 
@@ -224,7 +224,7 @@ Actores: El usuario de la aplicación
 
 6. El perfil de administrador tendrá acceso a todas las operaciones de mantenimiento (altas, bajas, modificaciones y consultas) de todas las entidades y relaciones del modelo de la aplicacion, ası como cambiar todos los parámetros que sean configurables.
 
-**Interoperabilidad **
+**Interoperabilidad**
 
 1. La aplicación deberá seguir una Arquitectura Orientada a Servicios, de forma que todas las funcionalidades de la aplicación deberán estar accesibles, además de a través de la interfaz de usuario, mediante llamadas a servicios web que cumplan con la arquitectura ReST.
 
@@ -232,7 +232,7 @@ Actores: El usuario de la aplicación
 
 3. También será valorable el hacer uso de datos procedentes de sistemas externos a la hora de poblar la base de datos del sistema.			
 					
-**Fiabilidad **
+**Fiabilidad**
 				
 1. Se realiza un correcto tratamiento de los errores originados por el usuario.
 
@@ -240,7 +240,7 @@ Actores: El usuario de la aplicación
 
 3. Las peticiones concurrentes de acceso a la base de datos deben dejar a la aplicación siempre en un estado consistente.
 				
-**Portabilidad **
+**Portabilidad**
 	
 1. Es recomendable que el sitio web sea multi-idioma, presentando los textos de la interfaz de usuario en castellano y en inglés. Asimismo, el tratamiento de fechas y números se hace de forma adecuada.
 
@@ -250,13 +250,13 @@ Actores: El usuario de la aplicación
 
 4. La aplicación deberá cumplir con los estándares marcados por el WWW Consortium (HTML 4.0 o superior, CSS 2.0, etc.), para maximizar su correcto uso en distintos navegadores.
 				
-**Eficiencia **
+**Eficiencia**
 
 1. Las consultas a la base de datos deberán estar optimizadas para evitar, por ejemplo, el problema de las N+1 consultas que surge con el uso de los motores ORM sin configurar. La base de datos deberá disponer de un pool de conexiones configurables.
 
 2. Se utilizan soluciones estándar o ad-hoc para cacheo de datos que permitan mejorar el rendimiento del sistema.
 			
-**Operabilidad **
+**Operabilidad**
 
 
 1. El sitio web deberá tener una estructura clara, ordenando el contenido y las funciones de la aplicación en pestañas o apartados que abarquen todas las funcionalidades disponibles, según el perfil de seguridad del usuario conectado.
@@ -267,7 +267,7 @@ Actores: El usuario de la aplicación
 
 4. El sitio web deberá cumplir con las normas de accesibilidad para aplicaciones web (WAI 2.0) definidas por el WWW Consortium, debiendo cumplir como mınimo el nivel A.
 				
-**Mantenibilidad **
+**Mantenibilidad**
 				
 1. En la implementación de las clases del modelo se respetan los principios clásicos de diseño (alta cohesión, bajo acoplamiento, etc.), y se aplican patrones de diseño habituales, como el Active Record o el Data Access Object.
 
