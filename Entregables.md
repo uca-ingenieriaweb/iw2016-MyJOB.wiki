@@ -1,4 +1,4 @@
-## Entregable 1 Documento de plan de proyecto:
+## Entregable 1 Documento de plan de proyecto
 
 ## Entregable 2 Documento de requisitos
 
