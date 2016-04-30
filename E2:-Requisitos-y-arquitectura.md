@@ -53,7 +53,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 * **Enviar notificaciones:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
 
 
-**Casos de uso**
+**3. Casos de uso**
 
 **CU-01 Nombre:** Registrar empresas
 
@@ -127,6 +127,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 **Descripción:** El sistema permitirá a los usuarios autorizados a consultar el perfil completo de los demandantes de empleo. 
 
 **Actores:** El usuario de la aplicación.
+
 **Flujos Básico:**
 * Consultar el perfil completo de los demandantes de empleo
 
