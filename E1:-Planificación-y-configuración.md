@@ -63,12 +63,15 @@ El grupo se reunirá cada jueves para revisar y controlar lo que se tiene hecho 
     **Entrega:** 02/06/16
 
 **4.- Diagrama de Gantt**
+
 Utilizaremos un diagrama de Grantt  para planificar y programar las tareas, permitiendo realizar el seguimiento y control del progreso de cada una de las etapas del proyecto, reproduciendo gráficamente las tareas, su duración y secuencia, además del calendario general del proyecto y la fecha de finalización prevista.
 
 DIAGRAMA...
 
 **5.- Herramienta del entorno de desarrollo y configuración**
+
 Vamos a utilizar la interfaz de entorno de desarrollo “Spring Tools Suit” junto con la tecnología  de Spring ROO, ya que gracias (entre otras funcionalidades) a la generación de código, hace que nos facilite y adelante mucho el trabajo que tenemos que realizar a la hora de implementar. Además, facilita la gestión del proyecto, en lo relativo a las dependencias necesarias, como pueden ser clases, librerías…etc. 
 
 **6.- Sistema de control de versiones**
+
 El sistema de versión de controles que hemos elegido ha sido Git, este será con el que trabajaremos y nos ayudará a mantener actualizado el proyecto a medida que vayamos avanzando y cumpliendo los requisitos pedidos en las entregas.
