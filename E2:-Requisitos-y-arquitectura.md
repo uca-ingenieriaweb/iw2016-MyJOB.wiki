@@ -198,7 +198,7 @@ Resuelta: cuando se ha(n) propuesto candidato(s) para incorporarse en el/los pue
 
 **CU-11 Nombre:** Enviar notificaciones
 
-**Descripción:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados.
+**Descripción:** El sistema deberá realizar notificaciones mediante email según determinados eventos. Por ejemplo: cuando el gestor busque y proponga posibles candidatos para la oferta, para informar a los que tienen una inscripción en curso que la misma se encuentra en estudio, para notificar cuando su candidatura ha sido descartada o cuando esta haya sido la finalmente aceptada. Asimismo, cuando el gestor cambie el estado de las ofertas de empleo se enviaran notificaciones automáticas a los implicados. 
 **Actores:** El usuario de la aplicación
 
 **Flujo Básico:**
