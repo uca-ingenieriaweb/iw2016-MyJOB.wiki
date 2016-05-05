@@ -67,7 +67,7 @@ El grupo se reunirá cada jueves para revisar y controlar lo que se tiene hecho 
 
 Utilizaremos un diagrama de Grantt  para planificar y programar las tareas, permitiendo realizar el seguimiento y control del progreso de cada una de las etapas del proyecto, reproduciendo gráficamente las tareas, su duración y secuencia, además del calendario general del proyecto y la fecha de finalización prevista.
 
-DIAGRAMA...
+![Diagrama de Gantt](http://imageshack.com/a/img922/728/09wqK5.png)
 
 **5.- Herramienta del entorno de desarrollo y configuración**
 
