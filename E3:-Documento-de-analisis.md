@@ -2,7 +2,7 @@
 
 En este punto del documento se tratará sobre:
 * **Diagrama de casos de uso** 
-* **Diagrama conceptual** (Diagrama de Gantt),
+* **Diagrama conceptual**,
 *  **Modelo de comportamiento del sistema** 
 * y por último los **Diagramas de robustez**.
 
