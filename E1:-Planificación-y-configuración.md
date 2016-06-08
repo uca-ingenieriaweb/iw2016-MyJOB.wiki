@@ -1,7 +1,7 @@
 ## Documento de plan de proyecto:
 
 En este punto del documento se tratará sobre:
-* ** los Miembros del equipo y sus roles** 
+* **Los Miembros del equipo y sus roles** 
 * **planificación del proyecto** (Diagrama de Gantt),
 *  **herramienta del entorno de desarrollo y configuración** 
 * y por último los **sistema de control de versiones**.
