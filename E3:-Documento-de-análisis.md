@@ -1,4 +1,4 @@
-## Documento de analisis
+## Documento de análisis
 
 En este punto del documento se tratará sobre:
 * **Diagrama de casos de uso** 
