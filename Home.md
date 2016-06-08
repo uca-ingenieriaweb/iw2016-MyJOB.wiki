@@ -1,7 +1,10 @@
 ## Proyecto de desarrollo de aplicación web
 
-Manuel Lazarich García
+## My JOB
 
-José Castilla Benitez
 
-Manuel Jesús Moreno Gonzalez
+## Componentes del grupo
+
+* José Castilla Benítez
+* Manuel Lazarich García
+* Manuel Jesús Moreno González
